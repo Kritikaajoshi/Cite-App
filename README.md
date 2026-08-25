@@ -1,4 +1,7 @@
 # Cite
+Live app: https://cite-rag-app.netlify.app
+Backend API: https://cite-app.onrender.com
+Source code: https://github.com/Kritikaajoshi/Cite-App
 
 A document question-answering app. Upload a document, ask a question, get an answer grounded in that document, with the source passages shown alongside it, not just an AI guessing from general knowledge.
 
