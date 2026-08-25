@@ -112,3 +112,10 @@ This requires the backend to already be running, and an account with at least on
 - Add streaming responses so the answer appears token by token instead of all at once.
 - Build an LLM-as-judge evaluation instead of keyword matching, use a second model call to grade each answer against a rubric.
 - Add conversation memory, so follow-up questions can reference the previous answer.
+
+## Known limitations
+
+- The in-code cosine similarity search compares every stored chunk on every question, this works fine at personal-project scale but would need a real vector database (Pinecone, Chroma, or MongoDB Atlas Vector Search) to stay fast past a few thousand chunks.
+- Only plain text paste and .txt file uploads are supported, no PDF, Word, or other formats yet.
+- The free hosting tiers (Render, Gemini API) have rate and usage limits that would need upgrading for real production traffic.
+- There is no conversation memory, each question is answered independently, follow-up questions cannot reference a previous answer.
