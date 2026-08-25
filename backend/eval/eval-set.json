@@ -1,0 +1,8 @@
+[
+  {
+    "id": "eval-1",
+    "question": "What is this document about?",
+    "expectedKeywords": ["replace with a real keyword from your test document"],
+    "notes": "Replace this whole file with real question/answer pairs based on a document you actually upload. See eval/README.md."
+  }
+]
