@@ -20,7 +20,7 @@ It also does not use a dedicated vector database (Pinecone, Chroma, etc). Instea
 - Frontend: React, Vite
 - Backend: Node.js, Express
 - Database: MongoDB (Mongoose)
-- AI: Gemini API, `gemini-embedding-001` for embeddings, `gemini-2.5-flash` for answers
+- AI: Gemini API, `gemini-embedding-001` for embeddings, `gemini-3.6-flash` for answers
 - Testing: Jest, Supertest, mongodb-memory-server
 - Evaluation: a custom keyword-matching eval harness (see `backend/eval/`)
 
